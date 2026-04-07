@@ -1,254 +1,256 @@
 {
     "total_atrasos": 973,
-    "total_horas_formatado": "814:40",
-    "atrasos_acima_15": 973,
-    "atrasos_acima_30": 560,
-    "atrasos_acima_60": 233,
-    "media_atraso_formatada": "00:50",
-    "top_10_15": [
+    "total_tempo_formatado": "814:40:00",
+    "qtd_ate_15": 0,
+    "qtd_15_30": 413,
+    "qtd_30_60": 327,
+    "qtd_acima_60": 233,
+    "media_atraso_formatada": "00:50:14",
+    "top_10_ate_15": [],
+    "top_10_15_30": [
         {
             "TÉCNICO": "JOSE LEANDRO DA SILVA GOMES -  GTEC",
-            "QUANTIDADE": 42,
-            "SOMA_MINUTOS": 1800.0,
-            "MAIOR_ATRASO_MIN": 162.0,
-            "SOMA_FORMATADA": "30:00",
-            "MAIOR_ATRASO_FORMATADO": "02:42"
-        },
-        {
-            "TÉCNICO": "ANDERSON MARQUES DOS SANTOS - SÃO PAULO - GTEC",
-            "QUANTIDADE": 40,
-            "SOMA_MINUTOS": 1592.0,
-            "MAIOR_ATRASO_MIN": 196.0,
-            "SOMA_FORMATADA": "26:32",
-            "MAIOR_ATRASO_FORMATADO": "03:16"
+            "QUANTIDADE": 24,
+            "SOMA_SEGUNDOS": 32760,
+            "MAIOR_ATRASO_SEG": 1740,
+            "SOMA_FORMATADA": "09:06:00",
+            "MAIOR_ATRASO_FORMATADO": "00:29:00"
         },
         {
             "TÉCNICO": "HIAN CASSIO OLIVEIRA CHIELE-JOINVILE-SC",
-            "QUANTIDADE": 39,
-            "SOMA_MINUTOS": 1625.0,
-            "MAIOR_ATRASO_MIN": 116.0,
-            "SOMA_FORMATADA": "27:05",
-            "MAIOR_ATRASO_FORMATADO": "01:56"
+            "QUANTIDADE": 20,
+            "SOMA_SEGUNDOS": 29820,
+            "MAIOR_ATRASO_SEG": 1800,
+            "SOMA_FORMATADA": "08:17:00",
+            "MAIOR_ATRASO_FORMATADO": "00:30:00"
+        },
+        {
+            "TÉCNICO": "ANDERSON MARQUES DOS SANTOS - SÃO PAULO - GTEC",
+            "QUANTIDADE": 19,
+            "SOMA_SEGUNDOS": 26100,
+            "MAIOR_ATRASO_SEG": 1800,
+            "SOMA_FORMATADA": "07:15:00",
+            "MAIOR_ATRASO_FORMATADO": "00:30:00"
         },
         {
             "TÉCNICO": "LUCAS SILVA DE OLIVEIRA - SÃO PAULO GTEC",
-            "QUANTIDADE": 39,
-            "SOMA_MINUTOS": 1589.0,
-            "MAIOR_ATRASO_MIN": 196.0,
-            "SOMA_FORMATADA": "26:29",
-            "MAIOR_ATRASO_FORMATADO": "03:16"
+            "QUANTIDADE": 19,
+            "SOMA_SEGUNDOS": 27300,
+            "MAIOR_ATRASO_SEG": 1680,
+            "SOMA_FORMATADA": "07:35:00",
+            "MAIOR_ATRASO_FORMATADO": "00:28:00"
+        },
+        {
+            "TÉCNICO": "TIAGO WILLIANS DOS SANTOS- T4S",
+            "QUANTIDADE": 15,
+            "SOMA_SEGUNDOS": 19500,
+            "MAIOR_ATRASO_SEG": 1740,
+            "SOMA_FORMATADA": "05:25:00",
+            "MAIOR_ATRASO_FORMATADO": "00:29:00"
         },
         {
             "TÉCNICO": "GABRIEL G.ISMERO. DE O. - DUQUE DE CAXIAS - RJ",
-            "QUANTIDADE": 33,
-            "SOMA_MINUTOS": 1180.0,
-            "MAIOR_ATRASO_MIN": 99.0,
-            "SOMA_FORMATADA": "19:40",
-            "MAIOR_ATRASO_FORMATADO": "01:39"
+            "QUANTIDADE": 14,
+            "SOMA_SEGUNDOS": 19440,
+            "MAIOR_ATRASO_SEG": 1800,
+            "SOMA_FORMATADA": "05:24:00",
+            "MAIOR_ATRASO_FORMATADO": "00:30:00"
         },
         {
-            "TÉCNICO": "FELIPE DARKIAN DOS SANTOS - GTEC",
-            "QUANTIDADE": 33,
-            "SOMA_MINUTOS": 2262.0,
-            "MAIOR_ATRASO_MIN": 190.0,
-            "SOMA_FORMATADA": "37:42",
-            "MAIOR_ATRASO_FORMATADO": "03:10"
+            "TÉCNICO": "CLERISTONE FERREIRA POLATO -  CARIACICA / ES",
+            "QUANTIDADE": 14,
+            "SOMA_SEGUNDOS": 19140,
+            "MAIOR_ATRASO_SEG": 1800,
+            "SOMA_FORMATADA": "05:19:00",
+            "MAIOR_ATRASO_FORMATADO": "00:30:00"
+        },
+        {
+            "TÉCNICO": "MARCO AURELIO PAZ BATISTA -OLINDA/PE",
+            "QUANTIDADE": 13,
+            "SOMA_SEGUNDOS": 17940,
+            "MAIOR_ATRASO_SEG": 1800,
+            "SOMA_FORMATADA": "04:59:00",
+            "MAIOR_ATRASO_FORMATADO": "00:30:00"
+        },
+        {
+            "TÉCNICO": "EVANDRO BRUNO DE LUCIA DIAS - MARINGA PR",
+            "QUANTIDADE": 11,
+            "SOMA_SEGUNDOS": 14760,
+            "MAIOR_ATRASO_SEG": 1620,
+            "SOMA_FORMATADA": "04:06:00",
+            "MAIOR_ATRASO_FORMATADO": "00:27:00"
         },
         {
             "TÉCNICO": "GUYLHERME DA SILVA DA COSTA - DUQUE DE CAXIAS RJ",
-            "QUANTIDADE": 29,
-            "SOMA_MINUTOS": 1372.0,
-            "MAIOR_ATRASO_MIN": 185.0,
-            "SOMA_FORMATADA": "22:52",
-            "MAIOR_ATRASO_FORMATADO": "03:05"
+            "QUANTIDADE": 11,
+            "SOMA_SEGUNDOS": 14460,
+            "MAIOR_ATRASO_SEG": 1800,
+            "SOMA_FORMATADA": "04:01:00",
+            "MAIOR_ATRASO_FORMATADO": "00:30:00"
+        }
+    ],
+    "top_10_30_60": [
+        {
+            "TÉCNICO": "GABRIEL G.ISMERO. DE O. - DUQUE DE CAXIAS - RJ",
+            "QUANTIDADE": 17,
+            "SOMA_SEGUNDOS": 40680,
+            "MAIOR_ATRASO_SEG": 3120,
+            "SOMA_FORMATADA": "11:18:00",
+            "MAIOR_ATRASO_FORMATADO": "00:52:00"
         },
         {
-            "TÉCNICO": "LUCKA LOURENCO DA CRUZ-CURITIBA-PR",
-            "QUANTIDADE": 28,
-            "SOMA_MINUTOS": 1358.0,
-            "MAIOR_ATRASO_MIN": 195.0,
-            "SOMA_FORMATADA": "22:38",
-            "MAIOR_ATRASO_FORMATADO": "03:15"
+            "TÉCNICO": "ANDERSON MARQUES DOS SANTOS - SÃO PAULO - GTEC",
+            "QUANTIDADE": 15,
+            "SOMA_SEGUNDOS": 33540,
+            "MAIOR_ATRASO_SEG": 3420,
+            "SOMA_FORMATADA": "09:19:00",
+            "MAIOR_ATRASO_FORMATADO": "00:57:00"
         },
         {
-            "TÉCNICO": "MARCOS VINICIO DA SILVA - PORTO ALEGRE RS",
-            "QUANTIDADE": 28,
-            "SOMA_MINUTOS": 1385.0,
-            "MAIOR_ATRASO_MIN": 170.0,
-            "SOMA_FORMATADA": "23:05",
-            "MAIOR_ATRASO_FORMATADO": "02:50"
+            "TÉCNICO": "LUCAS SILVA DE OLIVEIRA - SÃO PAULO GTEC",
+            "QUANTIDADE": 14,
+            "SOMA_SEGUNDOS": 33540,
+            "MAIOR_ATRASO_SEG": 2940,
+            "SOMA_FORMATADA": "09:19:00",
+            "MAIOR_ATRASO_FORMATADO": "00:49:00"
+        },
+        {
+            "TÉCNICO": "HIAN CASSIO OLIVEIRA CHIELE-JOINVILE-SC",
+            "QUANTIDADE": 13,
+            "SOMA_SEGUNDOS": 33720,
+            "MAIOR_ATRASO_SEG": 3300,
+            "SOMA_FORMATADA": "09:22:00",
+            "MAIOR_ATRASO_FORMATADO": "00:55:00"
         },
         {
             "TÉCNICO": "MATHEUS HENRIQUE OLIVEIRA FERREIRA - GTEC",
-            "QUANTIDADE": 27,
-            "SOMA_MINUTOS": 1097.0,
-            "MAIOR_ATRASO_MIN": 88.0,
-            "SOMA_FORMATADA": "18:17",
-            "MAIOR_ATRASO_FORMATADO": "01:28"
-        }
-    ],
-    "top_10_30": [
-        {
-            "TÉCNICO": "FELIPE DARKIAN DOS SANTOS - GTEC",
-            "QUANTIDADE": 24,
-            "SOMA_MINUTOS": 2059.0,
-            "MAIOR_ATRASO_MIN": 190.0,
-            "SOMA_FORMATADA": "34:19",
-            "MAIOR_ATRASO_FORMATADO": "03:10"
+            "QUANTIDADE": 13,
+            "SOMA_SEGUNDOS": 32220,
+            "MAIOR_ATRASO_SEG": 3360,
+            "SOMA_FORMATADA": "08:57:00",
+            "MAIOR_ATRASO_FORMATADO": "00:56:00"
         },
         {
-            "TÉCNICO": "ANDERSON MARQUES DOS SANTOS - SÃO PAULO - GTEC",
-            "QUANTIDADE": 21,
-            "SOMA_MINUTOS": 1157.0,
-            "MAIOR_ATRASO_MIN": 196.0,
-            "SOMA_FORMATADA": "19:17",
-            "MAIOR_ATRASO_FORMATADO": "03:16"
-        },
-        {
-            "TÉCNICO": "LUCAS SILVA DE OLIVEIRA - SÃO PAULO GTEC",
-            "QUANTIDADE": 20,
-            "SOMA_MINUTOS": 1134.0,
-            "MAIOR_ATRASO_MIN": 196.0,
-            "SOMA_FORMATADA": "18:54",
-            "MAIOR_ATRASO_FORMATADO": "03:16"
-        },
-        {
-            "TÉCNICO": "GABRIEL G.ISMERO. DE O. - DUQUE DE CAXIAS - RJ",
-            "QUANTIDADE": 19,
-            "SOMA_MINUTOS": 856.0,
-            "MAIOR_ATRASO_MIN": 99.0,
-            "SOMA_FORMATADA": "14:16",
-            "MAIOR_ATRASO_FORMATADO": "01:39"
-        },
-        {
-            "TÉCNICO": "HIAN CASSIO OLIVEIRA CHIELE-JOINVILE-SC",
-            "QUANTIDADE": 19,
-            "SOMA_MINUTOS": 1128.0,
-            "MAIOR_ATRASO_MIN": 116.0,
-            "SOMA_FORMATADA": "18:48",
-            "MAIOR_ATRASO_FORMATADO": "01:56"
-        },
-        {
-            "TÉCNICO": "LUIZ CARLOS RIBEIRO DA SILVA/BELO HORIZONTE MG",
-            "QUANTIDADE": 19,
-            "SOMA_MINUTOS": 1658.0,
-            "MAIOR_ATRASO_MIN": 189.0,
-            "SOMA_FORMATADA": "27:38",
-            "MAIOR_ATRASO_FORMATADO": "03:09"
-        },
-        {
-            "TÉCNICO": "GILMAR DE SOUZA - JOINVILLE",
-            "QUANTIDADE": 18,
-            "SOMA_MINUTOS": 1911.0,
-            "MAIOR_ATRASO_MIN": 464.0,
-            "SOMA_FORMATADA": "31:51",
-            "MAIOR_ATRASO_FORMATADO": "07:44"
-        },
-        {
-            "TÉCNICO": "JOSE LEANDRO DA SILVA GOMES -  GTEC",
-            "QUANTIDADE": 18,
-            "SOMA_MINUTOS": 1254.0,
-            "MAIOR_ATRASO_MIN": 162.0,
-            "SOMA_FORMATADA": "20:54",
-            "MAIOR_ATRASO_FORMATADO": "02:42"
+            "TÉCNICO": "LUCKA LOURENCO DA CRUZ-CURITIBA-PR",
+            "QUANTIDADE": 12,
+            "SOMA_SEGUNDOS": 30720,
+            "MAIOR_ATRASO_SEG": 3540,
+            "SOMA_FORMATADA": "08:32:00",
+            "MAIOR_ATRASO_FORMATADO": "00:59:00"
         },
         {
             "TÉCNICO": "GUYLHERME DA SILVA DA COSTA - DUQUE DE CAXIAS RJ",
-            "QUANTIDADE": 18,
-            "SOMA_MINUTOS": 1131.0,
-            "MAIOR_ATRASO_MIN": 185.0,
-            "SOMA_FORMATADA": "18:51",
-            "MAIOR_ATRASO_FORMATADO": "03:05"
-        },
-        {
-            "TÉCNICO": "MARCOS VINICIO DA SILVA - PORTO ALEGRE RS",
-            "QUANTIDADE": 18,
-            "SOMA_MINUTOS": 1131.0,
-            "MAIOR_ATRASO_MIN": 170.0,
-            "SOMA_FORMATADA": "18:51",
-            "MAIOR_ATRASO_FORMATADO": "02:50"
-        }
-    ],
-    "top_10_60": [
-        {
-            "TÉCNICO": "LUIZ CARLOS RIBEIRO DA SILVA/BELO HORIZONTE MG",
-            "QUANTIDADE": 14,
-            "SOMA_MINUTOS": 1457.0,
-            "MAIOR_ATRASO_MIN": 189.0,
-            "SOMA_FORMATADA": "24:17",
-            "MAIOR_ATRASO_FORMATADO": "03:09"
+            "QUANTIDADE": 12,
+            "SOMA_SEGUNDOS": 27540,
+            "MAIOR_ATRASO_SEG": 2820,
+            "SOMA_FORMATADA": "07:39:00",
+            "MAIOR_ATRASO_FORMATADO": "00:47:00"
         },
         {
             "TÉCNICO": "FELIPE DARKIAN DOS SANTOS - GTEC",
             "QUANTIDADE": 12,
-            "SOMA_MINUTOS": 1538.0,
-            "MAIOR_ATRASO_MIN": 190.0,
-            "SOMA_FORMATADA": "25:38",
-            "MAIOR_ATRASO_FORMATADO": "03:10"
+            "SOMA_SEGUNDOS": 31260,
+            "MAIOR_ATRASO_SEG": 3420,
+            "SOMA_FORMATADA": "08:41:00",
+            "MAIOR_ATRASO_FORMATADO": "00:57:00"
+        },
+        {
+            "TÉCNICO": "MARCOS VINICIO DA SILVA - PORTO ALEGRE RS",
+            "QUANTIDADE": 11,
+            "SOMA_SEGUNDOS": 26700,
+            "MAIOR_ATRASO_SEG": 3180,
+            "SOMA_FORMATADA": "07:25:00",
+            "MAIOR_ATRASO_FORMATADO": "00:53:00"
+        },
+        {
+            "TÉCNICO": "WILLIAM DA SILVA GUIMARAES - GUAÍBA / RS",
+            "QUANTIDADE": 11,
+            "SOMA_SEGUNDOS": 27480,
+            "MAIOR_ATRASO_SEG": 2940,
+            "SOMA_FORMATADA": "07:38:00",
+            "MAIOR_ATRASO_FORMATADO": "00:49:00"
+        }
+    ],
+    "top_10_acima_60": [
+        {
+            "TÉCNICO": "LUIZ CARLOS RIBEIRO DA SILVA/BELO HORIZONTE MG",
+            "QUANTIDADE": 14,
+            "SOMA_SEGUNDOS": 87420,
+            "MAIOR_ATRASO_SEG": 11340,
+            "SOMA_FORMATADA": "24:17:00",
+            "MAIOR_ATRASO_FORMATADO": "03:09:00"
+        },
+        {
+            "TÉCNICO": "FELIPE DARKIAN DOS SANTOS - GTEC",
+            "QUANTIDADE": 12,
+            "SOMA_SEGUNDOS": 92280,
+            "MAIOR_ATRASO_SEG": 11400,
+            "SOMA_FORMATADA": "25:38:00",
+            "MAIOR_ATRASO_FORMATADO": "03:10:00"
         },
         {
             "TÉCNICO": "GILMAR DE SOUZA - JOINVILLE",
             "QUANTIDADE": 9,
-            "SOMA_MINUTOS": 1585.0,
-            "MAIOR_ATRASO_MIN": 464.0,
-            "SOMA_FORMATADA": "26:25",
-            "MAIOR_ATRASO_FORMATADO": "07:44"
+            "SOMA_SEGUNDOS": 95100,
+            "MAIOR_ATRASO_SEG": 27840,
+            "SOMA_FORMATADA": "26:25:00",
+            "MAIOR_ATRASO_FORMATADO": "07:44:00"
         },
         {
             "TÉCNICO": "JOSE LEANDRO DA SILVA GOMES -  GTEC",
             "QUANTIDADE": 8,
-            "SOMA_MINUTOS": 815.0,
-            "MAIOR_ATRASO_MIN": 162.0,
-            "SOMA_FORMATADA": "13:35",
-            "MAIOR_ATRASO_FORMATADO": "02:42"
+            "SOMA_SEGUNDOS": 48900,
+            "MAIOR_ATRASO_SEG": 9720,
+            "SOMA_FORMATADA": "13:35:00",
+            "MAIOR_ATRASO_FORMATADO": "02:42:00"
         },
         {
             "TÉCNICO": "SAVIO HENRIQUE SANTOS DA SILVA - UBERLÂNDIA",
             "QUANTIDADE": 8,
-            "SOMA_MINUTOS": 817.0,
-            "MAIOR_ATRASO_MIN": 130.0,
-            "SOMA_FORMATADA": "13:37",
-            "MAIOR_ATRASO_FORMATADO": "02:10"
+            "SOMA_SEGUNDOS": 49020,
+            "MAIOR_ATRASO_SEG": 7800,
+            "SOMA_FORMATADA": "13:37:00",
+            "MAIOR_ATRASO_FORMATADO": "02:10:00"
         },
         {
             "TÉCNICO": "MARCOS VINICIO DA SILVA - PORTO ALEGRE RS",
             "QUANTIDADE": 7,
-            "SOMA_MINUTOS": 686.0,
-            "MAIOR_ATRASO_MIN": 170.0,
-            "SOMA_FORMATADA": "11:26",
-            "MAIOR_ATRASO_FORMATADO": "02:50"
+            "SOMA_SEGUNDOS": 41160,
+            "MAIOR_ATRASO_SEG": 10200,
+            "SOMA_FORMATADA": "11:26:00",
+            "MAIOR_ATRASO_FORMATADO": "02:50:00"
         },
         {
             "TÉCNICO": "CICERO RODRIGUES CHAVES DOS SANTOS - SOROCABA",
             "QUANTIDADE": 7,
-            "SOMA_MINUTOS": 815.0,
-            "MAIOR_ATRASO_MIN": 233.0,
-            "SOMA_FORMATADA": "13:35",
-            "MAIOR_ATRASO_FORMATADO": "03:53"
+            "SOMA_SEGUNDOS": 48900,
+            "MAIOR_ATRASO_SEG": 13980,
+            "SOMA_FORMATADA": "13:35:00",
+            "MAIOR_ATRASO_FORMATADO": "03:53:00"
         },
         {
             "TÉCNICO": "GUYLHERME DA SILVA DA COSTA - DUQUE DE CAXIAS RJ",
             "QUANTIDADE": 6,
-            "SOMA_MINUTOS": 672.0,
-            "MAIOR_ATRASO_MIN": 185.0,
-            "SOMA_FORMATADA": "11:12",
-            "MAIOR_ATRASO_FORMATADO": "03:05"
+            "SOMA_SEGUNDOS": 40320,
+            "MAIOR_ATRASO_SEG": 11100,
+            "SOMA_FORMATADA": "11:12:00",
+            "MAIOR_ATRASO_FORMATADO": "03:05:00"
         },
         {
             "TÉCNICO": "CLEYSON SANTOS CRUZ - EMBU DAS ARTES SP",
             "QUANTIDADE": 6,
-            "SOMA_MINUTOS": 546.0,
-            "MAIOR_ATRASO_MIN": 135.0,
-            "SOMA_FORMATADA": "09:06",
-            "MAIOR_ATRASO_FORMATADO": "02:15"
+            "SOMA_SEGUNDOS": 32760,
+            "MAIOR_ATRASO_SEG": 8100,
+            "SOMA_FORMATADA": "09:06:00",
+            "MAIOR_ATRASO_FORMATADO": "02:15:00"
         },
         {
             "TÉCNICO": "ANDERSON MARQUES DOS SANTOS - SÃO PAULO - GTEC",
             "QUANTIDADE": 6,
-            "SOMA_MINUTOS": 598.0,
-            "MAIOR_ATRASO_MIN": 196.0,
-            "SOMA_FORMATADA": "09:58",
-            "MAIOR_ATRASO_FORMATADO": "03:16"
+            "SOMA_SEGUNDOS": 35880,
+            "MAIOR_ATRASO_SEG": 11760,
+            "SOMA_FORMATADA": "09:58:00",
+            "MAIOR_ATRASO_FORMATADO": "03:16:00"
         }
     ]
 }
