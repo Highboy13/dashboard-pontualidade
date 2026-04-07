@@ -20,7 +20,7 @@
         }
 
         .container {
-            max-width: 1400px;
+            max-width: 1600px;
             margin: 0 auto;
         }
 
@@ -56,6 +56,10 @@
             border-radius: 10px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
             border-left: 5px solid #667eea;
+        }
+
+        .stat-card.info {
+            border-left-color: #3b82f6;
         }
 
         .stat-card.warning {
@@ -122,6 +126,7 @@
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(700px, 1fr));
             gap: 30px;
+            margin-bottom: 30px;
         }
 
         .table-container {
@@ -199,6 +204,7 @@
             border-radius: 5px;
             font-weight: 600;
             display: inline-block;
+            font-family: 'Courier New', monospace;
         }
 
         .badge.time {
@@ -246,101 +252,111 @@
     <div class="container">
         <header>
             <h1>📊 Dashboard de Pontualidade</h1>
-            <p class="subtitle">Análise dos 10 maiores ofensores de atrasos de técnicos</p>
+            <p class="subtitle">Análise detalhada dos atrasos de técnicos por faixas de tempo</p>
         </header>
 
         <div class="stats-grid">
-            <div class="stat-card">
+            <div class="stat-card info">
                 <div class="stat-label">Total de Atrasos</div>
                 <div class="stat-value"><span id="total-atrasos">0</span></div>
             </div>
-            <div class="stat-card warning">
-                <div class="stat-label">Soma Total de Atrasos</div>
-                <div class="stat-value"><span id="total-horas">00:00</span></div>
+            <div class="stat-card info">
+                <div class="stat-label">Tempo Total Acumulado</div>
+                <div class="stat-value"><span id="total-tempo" style="font-size: 1.8em;">00:00:00</span></div>
             </div>
             <div class="stat-card warning">
-                <div class="stat-label">Atrasos &gt; 15 minutos</div>
-                <div class="stat-value"><span id="atrasos-15">0</span></div>
+                <div class="stat-label">Até 15 Minutos</div>
+                <div class="stat-value"><span id="qtd-ate-15">0</span></div>
+            </div>
+            <div class="stat-card warning">
+                <div class="stat-label">15 até 30 Minutos</div>
+                <div class="stat-value"><span id="qtd-15-30">0</span></div>
             </div>
             <div class="stat-card danger">
-                <div class="stat-label">Atrasos &gt; 30 minutos</div>
-                <div class="stat-value"><span id="atrasos-30">0</span></div>
+                <div class="stat-label">30 até 60 Minutos</div>
+                <div class="stat-value"><span id="qtd-30-60">0</span></div>
             </div>
             <div class="stat-card critical">
-                <div class="stat-label">Atrasos &gt; 1 hora</div>
-                <div class="stat-value"><span id="atrasos-60">0</span></div>
+                <div class="stat-label">Acima de 1 Hora</div>
+                <div class="stat-value"><span id="qtd-acima-60">0</span></div>
             </div>
         </div>
 
         <div class="charts-grid">
             <div class="chart-container">
-                <div class="chart-title">🏆 Top 10 Ofensores (Atrasos &gt; 15 min)</div>
+                <div class="chart-title">📊 Distribuição de Atrasos por Faixa</div>
                 <div class="chart-wrapper">
-                    <canvas id="chart-15"></canvas>
+                    <canvas id="chart-distribuicao"></canvas>
                 </div>
             </div>
             <div class="chart-container">
-                <div class="chart-title">⚠️ Top 10 Ofensores (Atrasos &gt; 30 min)</div>
+                <div class="chart-title">🏆 Top 10 - Atrasos de 15 até 30 min</div>
                 <div class="chart-wrapper">
-                    <canvas id="chart-30"></canvas>
+                    <canvas id="chart-15-30"></canvas>
                 </div>
             </div>
             <div class="chart-container">
-                <div class="chart-title">🚨 Top 10 Ofensores (Atrasos &gt; 1 hora)</div>
+                <div class="chart-title">⚠️ Top 10 - Atrasos de 30 até 60 min</div>
                 <div class="chart-wrapper">
-                    <canvas id="chart-60"></canvas>
+                    <canvas id="chart-30-60"></canvas>
+                </div>
+            </div>
+            <div class="chart-container">
+                <div class="chart-title">🚨 Top 10 - Atrasos Acima de 1 Hora</div>
+                <div class="chart-wrapper">
+                    <canvas id="chart-acima-60"></canvas>
                 </div>
             </div>
         </div>
 
         <div class="tables-grid">
             <div class="table-container">
-                <div class="table-title">📋 Ranking - Atrasos &gt; 15 minutos</div>
+                <div class="table-title">📋 Ranking - Atrasos de 15 até 30 Minutos</div>
                 <table>
                     <thead>
                         <tr>
                             <th style="width: 40px;">#</th>
                             <th>Técnico</th>
                             <th style="width: 80px; text-align: center;">Qtd</th>
-                            <th style="width: 90px; text-align: center;">Soma</th>
-                            <th style="width: 90px; text-align: center;">Maior</th>
+                            <th style="width: 100px; text-align: center;">Soma Total</th>
+                            <th style="width: 100px; text-align: center;">Maior Atraso</th>
                         </tr>
                     </thead>
-                    <tbody id="table-15">
+                    <tbody id="table-15-30">
                     </tbody>
                 </table>
             </div>
 
             <div class="table-container">
-                <div class="table-title">📋 Ranking - Atrasos &gt; 30 minutos</div>
+                <div class="table-title">📋 Ranking - Atrasos de 30 até 60 Minutos</div>
                 <table>
                     <thead>
                         <tr>
                             <th style="width: 40px;">#</th>
                             <th>Técnico</th>
                             <th style="width: 80px; text-align: center;">Qtd</th>
-                            <th style="width: 90px; text-align: center;">Soma</th>
-                            <th style="width: 90px; text-align: center;">Maior</th>
+                            <th style="width: 100px; text-align: center;">Soma Total</th>
+                            <th style="width: 100px; text-align: center;">Maior Atraso</th>
                         </tr>
                     </thead>
-                    <tbody id="table-30">
+                    <tbody id="table-30-60">
                     </tbody>
                 </table>
             </div>
 
             <div class="table-container">
-                <div class="table-title">📋 Ranking - Atrasos &gt; 1 hora</div>
+                <div class="table-title">📋 Ranking - Atrasos Acima de 1 Hora</div>
                 <table>
                     <thead>
                         <tr>
                             <th style="width: 40px;">#</th>
                             <th>Técnico</th>
                             <th style="width: 80px; text-align: center;">Qtd</th>
-                            <th style="width: 90px; text-align: center;">Soma</th>
-                            <th style="width: 90px; text-align: center;">Maior</th>
+                            <th style="width: 100px; text-align: center;">Soma Total</th>
+                            <th style="width: 100px; text-align: center;">Maior Atraso</th>
                         </tr>
                     </thead>
-                    <tbody id="table-60">
+                    <tbody id="table-acima-60">
                     </tbody>
                 </table>
             </div>
@@ -359,13 +375,58 @@
                 
                 // Atualizar estatísticas
                 document.getElementById('total-atrasos').textContent = dashboardData.total_atrasos;
-                document.getElementById('total-horas').textContent = dashboardData.total_horas_formatado;
-                document.getElementById('atrasos-15').textContent = dashboardData.atrasos_acima_15;
-                document.getElementById('atrasos-30').textContent = dashboardData.atrasos_acima_30;
-                document.getElementById('atrasos-60').textContent = dashboardData.atrasos_acima_60;
+                document.getElementById('total-tempo').textContent = dashboardData.total_tempo_formatado;
+                document.getElementById('qtd-ate-15').textContent = dashboardData.qtd_ate_15;
+                document.getElementById('qtd-15-30').textContent = dashboardData.qtd_15_30;
+                document.getElementById('qtd-30-60').textContent = dashboardData.qtd_30_60;
+                document.getElementById('qtd-acima-60').textContent = dashboardData.qtd_acima_60;
                 document.getElementById('data-atualizacao').textContent = new Date().toLocaleString('pt-BR');
 
-                // Função para criar gráfico de barras
+                // Gráfico de Distribuição
+                const ctxDistribuicao = document.getElementById('chart-distribuicao').getContext('2d');
+                new Chart(ctxDistribuicao, {
+                    type: 'doughnut',
+                    data: {
+                        labels: ['Até 15 min', '15-30 min', '30-60 min', 'Acima de 1h'],
+                        datasets: [{
+                            data: [
+                                dashboardData.qtd_ate_15,
+                                dashboardData.qtd_15_30,
+                                dashboardData.qtd_30_60,
+                                dashboardData.qtd_acima_60
+                            ],
+                            backgroundColor: [
+                                'rgba(59, 130, 246, 0.7)',
+                                'rgba(245, 158, 11, 0.7)',
+                                'rgba(239, 68, 68, 0.7)',
+                                'rgba(153, 27, 27, 0.7)'
+                            ],
+                            borderColor: [
+                                'rgba(59, 130, 246, 1)',
+                                'rgba(245, 158, 11, 1)',
+                                'rgba(239, 68, 68, 1)',
+                                'rgba(153, 27, 27, 1)'
+                            ],
+                            borderWidth: 2
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: {
+                                position: 'bottom',
+                                labels: {
+                                    font: {
+                                        size: 14
+                                    }
+                                }
+                            }
+                        }
+                    }
+                });
+
+                // Função para criar gráfico de barras horizontal
                 function createBarChart(canvasId, data, label, backgroundColor) {
                     const ctx = document.getElementById(canvasId).getContext('2d');
                     const labels = data.map(item => {
@@ -408,10 +469,19 @@
                     });
                 }
 
-                // Criar gráficos
-                createBarChart('chart-15', dashboardData.top_10_15, 'Quantidade de Atrasos', 'rgba(251, 146, 60, 0.7)');
-                createBarChart('chart-30', dashboardData.top_10_30, 'Quantidade de Atrasos', 'rgba(239, 68, 68, 0.7)');
-                createBarChart('chart-60', dashboardData.top_10_60, 'Quantidade de Atrasos', 'rgba(153, 27, 27, 0.7)');
+                // Criar gráficos de barras
+                if (dashboardData.top_10_ate_15.length > 0) {
+                    createBarChart('chart-ate-15', dashboardData.top_10_ate_15, 'Quantidade', 'rgba(59, 130, 246, 0.7)');
+                }
+                if (dashboardData.top_10_15_30.length > 0) {
+                    createBarChart('chart-15-30', dashboardData.top_10_15_30, 'Quantidade', 'rgba(245, 158, 11, 0.7)');
+                }
+                if (dashboardData.top_10_30_60.length > 0) {
+                    createBarChart('chart-30-60', dashboardData.top_10_30_60, 'Quantidade', 'rgba(239, 68, 68, 0.7)');
+                }
+                if (dashboardData.top_10_acima_60.length > 0) {
+                    createBarChart('chart-acima-60', dashboardData.top_10_acima_60, 'Quantidade', 'rgba(153, 27, 27, 0.7)');
+                }
 
                 // Função para popular tabelas
                 function populateTable(tableId, data) {
@@ -436,12 +506,14 @@
                 }
 
                 // Popular tabelas
-                populateTable('table-15', dashboardData.top_10_15);
-                populateTable('table-30', dashboardData.top_10_30);
-                populateTable('table-60', dashboardData.top_10_60);
+                populateTable('table-ate-15', dashboardData.top_10_ate_15);
+                populateTable('table-15-30', dashboardData.top_10_15_30);
+                populateTable('table-30-60', dashboardData.top_10_30_60);
+                populateTable('table-acima-60', dashboardData.top_10_acima_60);
 
             } catch (error) {
                 console.error('Erro ao carregar dados do dashboard:', error);
+                document.body.innerHTML = "<h1>Erro ao carregar o dashboard.</h1><p>Verifique se o arquivo 'dashboard_data.json' foi gerado corretamente e se a planilha Excel foi carregada.</p>";
             }
         }
 
